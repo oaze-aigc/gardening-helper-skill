@@ -1,0 +1,6 @@
+name: "gardening_helper"
+title: "园艺助手"
+description: "触发词「帮我种花」。把「养啥死啥」变成一套对症的养护日历：先看光照和气候，再选植物。"
+category: "Life"
+include_in_prompt: true
+version: "0.1.0"
